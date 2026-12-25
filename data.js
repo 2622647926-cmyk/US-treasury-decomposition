@@ -1,5 +1,5 @@
 window.chartData = {
-    "update_time": "2026-12-24 10:51:35",
+    "update_time": "2026-12-25 10:41:54",
     "target_midpoint": 4.125,
     "futures_contract": "ZQZ26.CBT",
     "futures_price": 95.93250274658203,
